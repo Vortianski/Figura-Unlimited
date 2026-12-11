@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "xox.labvorty.figura_unlimited.fabric.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "client.WardrobeScreenMixin",
+    "client.ButtonAccessor",
+    "client.AvatarManagerMixin",
+    "client.CloudPingMixin",
+    "client.PingNetworkMixin",
+    "client.StatusWidgetMixin",
+    "client.NetworkStuffMixin"
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

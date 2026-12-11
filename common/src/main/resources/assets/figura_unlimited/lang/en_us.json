@@ -1,0 +1,17 @@
+{
+  "figura_unlimited.wardrobe.upload": "Upload avatar to server",
+  "figura_unlimited.wardrobe.upload.panic": "Disable panic mode to manage server avatars",
+  "figura_unlimited.wardrobe.upload.uploading": "Uploading avatar...",
+  "figura_unlimited.wardrobe.upload.cooldown": "Please wait %s seconds",
+  "figura_unlimited.wardrobe.upload.unavailable": "Server synchronization is unavailable",
+  "figura_unlimited.wardrobe.upload.no_avatar": "Select an avatar first",
+  "figura_unlimited.wardrobe.upload.loading": "Avatar is still loading",
+  "figura_unlimited.wardrobe.upload.too_large": "Avatar is too large (%s / %s KiB)",
+  "figura_unlimited.wardrobe.delete": "Delete avatar from server",
+  "figura_unlimited.wardrobe.delete.pending": "Deleting avatar...",
+  "figura_unlimited.wardrobe.delete.checking": "Checking stored avatar status...",
+  "figura_unlimited.wardrobe.delete.none": "No avatar stored on this server",
+  "figura_unlimited.status.backend": "Figura Unlimited",
+  "figura_unlimited.status.backend.connected": "Connected to custom backend",
+  "figura_unlimited.status.backend.description": "This server provides its own avatar synchronization."
+}

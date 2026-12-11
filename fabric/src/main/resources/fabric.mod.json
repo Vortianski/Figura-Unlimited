@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "figura_unlimited",
+  "version": "${version}",
+  "name": "Figura: Unlimited",
+  "description": "An addon for Figura that synchronizes avatars through the Minecraft server without relying on Figura Cloud",
+  "authors": [
+    "Vortianski"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xox.labvorty.figura_unlimited.fabric.FiguraUnlimitedModFabric"
+    ],
+    "client": [
+      "xox.labvorty.figura_unlimited.fabric.client.FiguraUnlimitedModFabricClient"
+    ]
+  },
+  "mixins": [
+    "figura_unlimited.mixins.json",
+    "figura_unlimited-fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "figura": "*"
+  }
+}
