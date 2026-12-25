@@ -12,6 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.data.figura.FormattingUtilities;
 
 @Mixin(value = StatusWidget.class, remap = false)
 public abstract class StatusWidgetMixin {
@@ -31,11 +32,17 @@ public abstract class StatusWidgetMixin {
     private void figura_unlimited$getTooltipFor(int type, CallbackInfoReturnable<Component> cir) {
         if (!figura_unlimited$isCustomBackend(type)) return;
 
-        cir.setReturnValue(Component.translatable("figura_unlimited.status.backend")
-                .withStyle(ChatFormatting.GREEN)
-                .append("\n")
-                .append(Component.translatable("figura_unlimited.status.backend.connected"))
-                .append("\n\n")
-                .append(Component.translatable("figura_unlimited.status.backend.description").withStyle(ChatFormatting.GRAY)));
+        cir.setReturnValue(
+                Component.translatable("figura_unlimited.status.backend")
+                        .withStyle(ChatFormatting.GREEN)
+                        .append("\n")
+                        .append(Component.translatable("figura_unlimited.status.backend.connected"))
+                        .append("\n\n")
+                        .append(Component.translatable("figura_unlimited.status.backend.description").withStyle(ChatFormatting.GRAY))
+                        .append("\n")
+                        .append(Component.translatable("figura_unlimited.status.backend.size_limit", FormattingUtilities.formatSize(ClientConnection.getMaxAvatarSize())).withStyle(ChatFormatting.GRAY))
+                        .append("\n")
+                        .append(Component.translatable("figura_unlimited.status.backend.upload_cooldown", FormattingUtilities.formatDuration(ClientConnection.getUploadCooldownMs())).withStyle(ChatFormatting.GRAY))
+        );
     }
 }

@@ -4,6 +4,7 @@ import net.minecraft.nbt.CompoundTag;
 import org.figuramc.figura.FiguraMod;
 import org.figuramc.figura.avatar.Avatar;
 import org.figuramc.figura.avatar.AvatarManager;
+import xox.labvorty.figura_unlimited.fabric.mixin_helpers.AvatarAccessor;
 
 import java.util.UUID;
 
@@ -37,5 +38,12 @@ public final class FiguraPlatformImpl {
         if (avatar != null) {
             avatar.runPing(id, data);
         }
+    }
+
+    public static long getProfiler(UUID owner) {
+        Avatar avatar = AvatarManager.getAvatarForPlayer(owner);
+
+        if (avatar == null) return 0;
+        return ((AvatarAccessor)avatar).figura_unlimited$grabNanos();
     }
 }

@@ -30,4 +30,9 @@ public final class FiguraPlatform {
     public static void runPing(UUID owner, int id, byte[] data) {
         throw new AssertionError();
     }
+
+    @ExpectPlatform
+    public static long getProfiler(UUID owner) {
+        throw new AssertionError();
+    }
 }

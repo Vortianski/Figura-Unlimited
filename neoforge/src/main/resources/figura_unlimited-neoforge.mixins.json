@@ -10,7 +10,10 @@
     "client.PingNetworkMixin",
     "client.AvatarManagerMixin",
     "client.StatusWidgetMixin",
-    "client.NetworkStuffMixin"
+    "client.NetworkStuffMixin",
+    "client.AvatarMixin",
+    "client.FiguraModMixin",
+    "client.MinecraftMixin"
   ],
   "mixins": [
   ],

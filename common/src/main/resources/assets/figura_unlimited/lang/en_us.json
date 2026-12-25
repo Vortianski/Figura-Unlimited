@@ -13,5 +13,9 @@
   "figura_unlimited.wardrobe.delete.none": "No avatar stored on this server",
   "figura_unlimited.status.backend": "Figura Unlimited",
   "figura_unlimited.status.backend.connected": "Connected to custom backend",
-  "figura_unlimited.status.backend.description": "This server provides its own avatar synchronization."
+  "figura_unlimited.status.backend.description": "This server provides its own avatar synchronization.",
+
+  "figura_unlimited.status.backend.size_limit": "Avatar size limit: %s",
+  "figura_unlimited.status.backend.upload_cooldown": "Upload cooldown: %s",
+  "figura_unlimited.status.backend.ping_limit": "Ping limit: %s/s"
 }

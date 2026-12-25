@@ -27,6 +27,7 @@ An addon for Figura that allows players to upload and synchronize their avatars 
 - Admin-only commands for managing uploaded avatars
 - LAN support
 - Support for Fabric and NeoForge
+- Client profiler access
 
 ## Installation
 

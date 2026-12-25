@@ -5,8 +5,10 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
 import xox.labvorty.figura_unlimited.data.figura.*;
+import xox.labvorty.figura_unlimited.neoforge.client.AvatarClientCommands;
 import xox.labvorty.figura_unlimited.neoforge.client.ServerAvatarClient;
 
 @EventBusSubscriber(modid = FiguraUnlimitedMod.MOD_ID, value = Dist.CLIENT)
@@ -28,5 +30,10 @@ public final class NeoForgeClientEvents {
         ClientAvatarDeletion.reset();
         ServerAvatarClient.reset();
         ClientConnection.reset();
+    }
+
+    @SubscribeEvent
+    public static void onRegisterCommands(RegisterClientCommandsEvent event) {
+        AvatarClientCommands.register(event.getDispatcher());
     }
 }
