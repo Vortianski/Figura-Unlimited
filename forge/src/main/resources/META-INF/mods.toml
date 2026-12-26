@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "figura_unlimited"
+version = "${version}"
+displayName = "Figura: Unlimited"
+authors = "Vortianski"
+description = '''
+An addon for Figura that synchronizes avatars through the Minecraft server without relying on Figura Cloud
+'''
+logoFile = "icon.png"
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.figura_unlimited]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4.10,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.figura_unlimited]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
+

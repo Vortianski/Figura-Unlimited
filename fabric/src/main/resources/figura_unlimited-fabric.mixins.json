@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "xox.labvorty.figura_unlimited.fabric.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+    "client.AvatarManagerMixin",
+    "client.AvatarMixin",
+    "client.ButtonAccessor",
+    "client.CloudPingMixin",
+    "client.FiguraModMixin",
+    "client.MinecraftMixin",
+    "client.NetworkStuffMixin",
+    "client.PingNetworkMixin",
+    "client.StatusWidgetMixin",
+    "client.WardrobeScreenMixin"
+  ],
+  "mixins": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
