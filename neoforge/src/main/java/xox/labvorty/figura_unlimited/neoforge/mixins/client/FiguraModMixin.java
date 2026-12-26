@@ -3,15 +3,11 @@ package xox.labvorty.figura_unlimited.neoforge.mixins.client;
 import org.figuramc.figura.FiguraMod;
 import org.figuramc.figura.avatar.Avatar;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import xox.labvorty.figura_unlimited.neoforge.client.AvatarProfiler;
-import xox.labvorty.figura_unlimited.neoforge.mixin_helpers.AvatarAccessor;
-
-import java.util.Arrays;
 
 @Mixin(FiguraMod.class)
 public class FiguraModMixin {

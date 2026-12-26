@@ -5,8 +5,8 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import xox.labvorty.figura_unlimited.neoforge.client.ClientPingSync;
 import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.neoforge.client.ClientPingSync;
 
 @Mixin(value = NetworkStuff.class, remap = false)
 public abstract class PingNetworkMixin {

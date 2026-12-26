@@ -7,7 +7,10 @@ import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterClientCommandsEvent;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.figura.*;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDeletion;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDownload;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
 import xox.labvorty.figura_unlimited.neoforge.client.AvatarClientCommands;
 import xox.labvorty.figura_unlimited.neoforge.client.ServerAvatarClient;
 

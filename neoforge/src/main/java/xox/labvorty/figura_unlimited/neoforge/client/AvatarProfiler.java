@@ -1,7 +1,6 @@
 package xox.labvorty.figura_unlimited.neoforge.client;
 
 import org.figuramc.figura.avatar.Avatar;
-import org.spongepowered.asm.mixin.Unique;
 import xox.labvorty.figura_unlimited.neoforge.mixin_helpers.AvatarAccessor;
 
 import java.util.Arrays;

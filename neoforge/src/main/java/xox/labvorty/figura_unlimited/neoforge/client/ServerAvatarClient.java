@@ -10,18 +10,13 @@ import org.figuramc.figura.avatar.AvatarManager;
 import org.figuramc.figura.avatar.local.LocalAvatarLoader;
 import org.figuramc.figura.gui.widgets.lists.AvatarList;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDownload;
 import xox.labvorty.figura_unlimited.data.figura.ClientAvatarCache;
-import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDownload;
 import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
 import xox.labvorty.figura_unlimited.data.network.AvatarUpdatePayload;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Map;
-import java.util.Set;
-import java.util.UUID;
+import java.util.*;
 
 public final class ServerAvatarClient {
     private static final long SECOND = 1_000_000_000L;

@@ -1,7 +1,7 @@
 package xox.labvorty.figura_unlimited.data.figura;
 
-import java.nio.ByteBuffer;
 import java.nio.BufferUnderflowException;
+import java.nio.ByteBuffer;
 
 public final class PingLimits {
     public static final int MAX_BYTES = 1024;

@@ -10,6 +10,8 @@ An addon for Figura that allows players to upload and synchronize their avatars 
 | --- | --- | --- |
 | NeoForge | 1.21.1 | 0.1.6 |
 | Fabric | 1.21.1 | 0.1.6 |
+| Forge/NeoForge | 1.20.1 | 0.1.6 |
+| Fabric | 1.20.1 | 0.1.6 |
 
 ## Supported Languages
 

@@ -8,8 +8,8 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
 import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
 
 import java.nio.file.Path;
 import java.util.UUID;

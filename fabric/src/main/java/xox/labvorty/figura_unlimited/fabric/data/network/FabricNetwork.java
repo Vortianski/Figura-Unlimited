@@ -1,9 +1,12 @@
 package xox.labvorty.figura_unlimited.fabric.data.network;
 
-import net.fabricmc.fabric.api.event.lifecycle.v1.*;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import xox.labvorty.figura_unlimited.data.figura.AvatarAdminCommands;
-import net.fabricmc.fabric.api.networking.v1.*;
 import xox.labvorty.figura_unlimited.data.figura.ServerAvatarSync;
 import xox.labvorty.figura_unlimited.data.figura.ServerConnection;
 import xox.labvorty.figura_unlimited.data.network.*;

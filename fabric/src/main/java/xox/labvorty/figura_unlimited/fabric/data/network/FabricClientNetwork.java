@@ -1,11 +1,15 @@
 package xox.labvorty.figura_unlimited.fabric.data.network;
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.networking.v1.*;
-import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
-import xox.labvorty.figura_unlimited.fabric.client.ClientPingSync;
-import xox.labvorty.figura_unlimited.data.figura.*;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDeletion;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDownload;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
 import xox.labvorty.figura_unlimited.data.network.*;
+import xox.labvorty.figura_unlimited.fabric.client.ClientPingSync;
+import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
 
 public final class FabricClientNetwork {
     public static void init() {

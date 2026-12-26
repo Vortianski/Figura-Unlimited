@@ -1,8 +1,10 @@
 package xox.labvorty.figura_unlimited.data.figura;
 
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.network.*;
+import xox.labvorty.figura_unlimited.data.network.AvatarDeleteRequestPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarDeleteResultPayload;
 import xox.labvorty.figura_unlimited.platform.ClientNetworkPlatform;
+
 import java.util.UUID;
 
 public final class ClientAvatarDeletion {

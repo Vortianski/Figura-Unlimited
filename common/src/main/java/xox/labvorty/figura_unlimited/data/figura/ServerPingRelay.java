@@ -5,6 +5,7 @@ import net.minecraft.server.level.ServerPlayer;
 import xox.labvorty.figura_unlimited.data.network.AvatarPingPayload;
 import xox.labvorty.figura_unlimited.data.network.AvatarPingRequestPayload;
 import xox.labvorty.figura_unlimited.platform.ServerNetworkPlatform;
+
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;

@@ -9,12 +9,18 @@ import org.figuramc.figura.avatar.Avatar;
 import org.figuramc.figura.avatar.AvatarManager;
 import org.figuramc.figura.gui.screens.WardrobeScreen;
 import org.figuramc.figura.gui.widgets.Button;
-import org.spongepowered.asm.mixin.*;
-import org.spongepowered.asm.mixin.injection.*;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.figura.*;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDeletion;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.fabric.client.ServerAvatarClient;
+
 import java.util.Locale;
 
 @Mixin(value = WardrobeScreen.class, remap = false)

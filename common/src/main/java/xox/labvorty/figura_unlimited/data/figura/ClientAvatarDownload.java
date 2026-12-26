@@ -2,9 +2,16 @@ package xox.labvorty.figura_unlimited.data.figura;
 
 import net.minecraft.nbt.CompoundTag;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.network.*;
+import xox.labvorty.figura_unlimited.data.network.AvatarDownloadChunkPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarDownloadEndPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarDownloadStartPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarRequestPayload;
 import xox.labvorty.figura_unlimited.platform.ClientNetworkPlatform;
-import java.util.*;
+
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.UUID;
 import java.util.concurrent.Future;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;

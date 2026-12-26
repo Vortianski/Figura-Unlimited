@@ -1,9 +1,13 @@
 package xox.labvorty.figura_unlimited.data.figura;
+
+import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
+
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
-import java.nio.file.*;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardOpenOption;
 import java.util.Properties;
-import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
 
 public record ServerTuning(
         long storageBytes,

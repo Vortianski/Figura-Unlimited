@@ -8,6 +8,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.NotNull;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
+
 import java.util.UUID;
 
 public record AvatarDeleteResultPayload(

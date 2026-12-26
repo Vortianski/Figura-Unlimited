@@ -2,12 +2,19 @@ package xox.labvorty.figura_unlimited.data.figura;
 
 import net.minecraft.nbt.CompoundTag;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.network.*;
+import xox.labvorty.figura_unlimited.data.network.AvatarUploadChunkPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarUploadEndPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarUploadResultPayload;
+import xox.labvorty.figura_unlimited.data.network.AvatarUploadStartPayload;
 import xox.labvorty.figura_unlimited.platform.ClientNetworkPlatform;
 import xox.labvorty.figura_unlimited.platform.FiguraPlatform;
+
 import java.util.Arrays;
 import java.util.UUID;
-import java.util.concurrent.*;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.Future;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 
 public final class ClientAvatarSync {
     private static final int CHUNKS_PER_TICK = 8;

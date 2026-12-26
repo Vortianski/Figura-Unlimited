@@ -3,13 +3,13 @@ package xox.labvorty.figura_unlimited.neoforge.data.network;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
-import xox.labvorty.figura_unlimited.data.figura.AvatarAdminCommands;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
+import xox.labvorty.figura_unlimited.data.figura.AvatarAdminCommands;
 
 @EventBusSubscriber(modid = FiguraUnlimitedMod.MOD_ID)
 public final class NeoForgeServerEvents {

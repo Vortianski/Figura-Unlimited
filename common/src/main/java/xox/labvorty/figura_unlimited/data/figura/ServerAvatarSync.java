@@ -6,6 +6,7 @@ import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
 import xox.labvorty.figura_unlimited.data.network.*;
 import xox.labvorty.figura_unlimited.platform.ServerConfig;
 import xox.labvorty.figura_unlimited.platform.ServerNetworkPlatform;
+
 import java.util.*;
 import java.util.concurrent.*;
 import java.util.function.Consumer;

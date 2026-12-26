@@ -7,6 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import org.jetbrains.annotations.NotNull;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
 import xox.labvorty.figura_unlimited.data.figura.PingLimits;
+
 import java.util.UUID;
 
 public record AvatarPingPayload(

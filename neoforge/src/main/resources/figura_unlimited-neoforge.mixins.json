@@ -4,16 +4,16 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
-    "client.ButtonAccessor",
-    "client.WardrobeScreenMixin",
-    "client.CloudPingMixin",
-    "client.PingNetworkMixin",
     "client.AvatarManagerMixin",
-    "client.StatusWidgetMixin",
-    "client.NetworkStuffMixin",
     "client.AvatarMixin",
+    "client.ButtonAccessor",
+    "client.CloudPingMixin",
     "client.FiguraModMixin",
-    "client.MinecraftMixin"
+    "client.MinecraftMixin",
+    "client.NetworkStuffMixin",
+    "client.PingNetworkMixin",
+    "client.StatusWidgetMixin",
+    "client.WardrobeScreenMixin"
   ],
   "mixins": [
   ],
