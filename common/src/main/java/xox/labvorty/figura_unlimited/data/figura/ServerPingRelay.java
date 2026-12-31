@@ -5,7 +5,6 @@ import net.minecraft.server.level.ServerPlayer;
 import xox.labvorty.figura_unlimited.data.network.AvatarPingPayload;
 import xox.labvorty.figura_unlimited.data.network.AvatarPingRequestPayload;
 import xox.labvorty.figura_unlimited.platform.ServerNetworkPlatform;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
@@ -32,8 +31,8 @@ public final class ServerPingRelay {
     public void onPing(ServerPlayer sender, AvatarPingRequestPayload payload) {
         if (!connection.isActive(sender)) return;
         UUID owner = sender.getUUID();
-        String hash = storage.getHash(owner);
-        if (hash == null || !hash.equals(payload.hash())) return;
+        String hash = FallbackAvatarRegistry.resolvePingHash(storage.getHash(owner), payload.hash());
+        if (hash == null) return;
         Bucket rate = rates.computeIfAbsent(owner, ignored -> new Bucket(tuning.pingRate(), tuning.pingBurst()));
         if (!rate.consume(1) || !PingLimits.valid(payload.data())) return;
         MinecraftServer server = sender.getServer();

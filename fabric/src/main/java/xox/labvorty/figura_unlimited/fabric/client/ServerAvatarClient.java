@@ -10,13 +10,19 @@ import org.figuramc.figura.avatar.AvatarManager;
 import org.figuramc.figura.avatar.local.LocalAvatarLoader;
 import org.figuramc.figura.gui.widgets.lists.AvatarList;
 import xox.labvorty.figura_unlimited.FiguraUnlimitedMod;
-import xox.labvorty.figura_unlimited.data.figura.ClientAvatarCache;
 import xox.labvorty.figura_unlimited.data.figura.ClientAvatarDownload;
-import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarCache;
 import xox.labvorty.figura_unlimited.data.figura.ClientConnection;
+import xox.labvorty.figura_unlimited.data.figura.ClientAvatarSync;
+import xox.labvorty.figura_unlimited.data.figura.FallbackAvatarRegistry;
 import xox.labvorty.figura_unlimited.data.network.AvatarUpdatePayload;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
 
 public final class ServerAvatarClient {
     private static final long SECOND = 1_000_000_000L;
@@ -290,6 +296,24 @@ public final class ServerAvatarClient {
         }
     }
 
+    public static boolean isFallbackAllowed(UUID owner) {
+        if (!ClientConnection.isActive()) {
+            return true;
+        }
+
+        Minecraft minecraft = Minecraft.getInstance();
+
+        if (owner == null || !ready || minecraft.getConnection() != sessionConnection
+                || minecraft.level != level || !ONLINE.contains(owner)
+                || (owner.equals(localId()) && isSelectedLocal())) {
+            return false;
+        }
+
+        State state = STATES.get(owner);
+        return state != null && state.downloaded && !state.hasAvatar
+                && state.absenceHandled && !state.failed;
+    }
+
     public static String getPingHash(Avatar avatar) {
         if (avatar == null
                 || !avatar.loaded
@@ -299,6 +323,12 @@ public final class ServerAvatarClient {
         ) return null;
 
         UUID owner = avatar.owner;
+        String fallbackHash = FallbackAvatarRegistry.getHash(avatar.nbt);
+
+        if (fallbackHash != null && isFallbackAllowed(owner)) {
+            return fallbackHash;
+        }
+
         if (owner.equals(localId())) {
             if (!hasOwnAvatar()) return null;
             if (isSelectedLocal()) return ClientAvatarSync.getUploadedHash(avatar.nbt);
